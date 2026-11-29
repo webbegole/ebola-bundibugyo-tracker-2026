@@ -12,8 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**November 28.** Confirmed cases in Congo rose by 87 on November 26, the highest daily count since November 18 and an increase of 27.9 percent on the day before. Health authorities [reported](https://insp.cd/sitrep-n196-mve-bdbv-26-11-2026/) 35 more confirmed deaths.
+**November 29.** Deaths in Congo passed 6,000. Health authorities [reported](https://insp.cd/sitrep-n197-mve-bdbv-27-11-2026/) 47 more confirmed deaths on November 27, along with 78 new confirmed cases, down 10.3 percent on the day before. Nord-Kivu again took more new cases than Ituri, 43 against 32.
 
-Nord-Kivu took 54 of the new cases against Ituri's 27. The province that was not the source of this outbreak is now driving it, and its case fatality rate of 55.9 percent runs well above the national 49.1. Twenty-five of the 35 deaths happened in the community rather than in care. Fighting between the army and the Convention for the Popular Revolution [continues to disrupt](https://www.aljazeera.com/news/2026/11/26/dr-congo-ebola-cases-surpass-12000-as-fighting-disrupts-response-in-east) the response in the east.
+WHO kept the outbreak a public health emergency of international concern and issued [updated recommendations](https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research) on November 25. It has verified at least 94 attacks on health care in Congo since the emergency was declared six months ago, and it now asks other countries to identify and assess travellers who may have been exposed.
 
-Across the five countries that have reported cases, the total stands at **12,207 confirmed cases and 5,982 confirmed deaths**.
+Across the five countries that have reported cases, the total stands at **12,285 confirmed cases and 6,029 confirmed deaths**.
