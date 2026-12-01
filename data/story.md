@@ -12,8 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**November 29.** Deaths in Congo passed 6,000. Health authorities [reported](https://insp.cd/sitrep-n197-mve-bdbv-27-11-2026/) 47 more confirmed deaths on November 27, along with 78 new confirmed cases, down 10.3 percent on the day before. Nord-Kivu again took more new cases than Ituri, 43 against 32.
+**November 30.** Volunteers in Ituri received the first doses of a vaccine candidate aimed at Bundibugyo, the Ebola species behind this outbreak. The ChAdOx1 BDBV shot, developed by the University of Oxford and the Serum Institute of India, is being [tested](https://www.rte.ie/news/world/2026/1130/1601223-ebola-vaccine-trial/) in the province where the epidemic began. No vaccine is approved against this species.
 
-WHO kept the outbreak a public health emergency of international concern and issued [updated recommendations](https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research) on November 25. It has verified at least 94 attacks on health care in Congo since the emergency was declared six months ago, and it now asks other countries to identify and assess travellers who may have been exposed.
+Congo reported 64 new confirmed cases on November 28 and 48 on November 29, the lowest daily count since November 21. Nord-Kivu took more new cases than Ituri on both days.
 
-Across the five countries that have reported cases, the total stands at **12,285 confirmed cases and 6,029 confirmed deaths**.
+Across the five countries that have reported cases, the total stands at **12,397 confirmed cases and 6,086 confirmed deaths**.
