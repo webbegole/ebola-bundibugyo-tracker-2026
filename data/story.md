@@ -12,8 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**November 30.** Volunteers in Ituri received the first doses of a vaccine candidate aimed at Bundibugyo, the Ebola species behind this outbreak. The ChAdOx1 BDBV shot, developed by the University of Oxford and the Serum Institute of India, is being [tested](https://www.rte.ie/news/world/2026/1130/1601223-ebola-vaccine-trial/) in the province where the epidemic began. No vaccine is approved against this species.
+**December 4.** WHO now calls this the largest Ebola outbreak ever recorded in the Democratic Republic of the Congo, counting every virus species. The finding appears in a [situation update](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632) that rates the risk inside the country very high.
 
-Congo reported 64 new confirmed cases on November 28 and 48 on November 29, the lowest daily count since November 21. Nord-Kivu took more new cases than Ituri on both days.
+Transmission is high and sustained. WHO counted 937 new cases and 531 deaths in the twelve days to December 2. Nord-Kivu has reported more cases than Ituri over the past three weeks, though Ituri still holds about two thirds of the national total. Contact tracing reaches about 81 percent of listed contacts, short of the 95 percent target.
 
-Across the five countries that have reported cases, the total stands at **12,397 confirmed cases and 6,086 confirmed deaths**.
+Across the five countries that have reported cases, the total stands at **12,581 confirmed cases and 6,213 confirmed deaths**.
