@@ -12,8 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**December 4.** WHO now calls this the largest Ebola outbreak ever recorded in the Democratic Republic of the Congo, counting every virus species. The finding appears in a [situation update](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632) that rates the risk inside the country very high.
+**December 6.** WHO says violence in eastern Congo is making the outbreak nearly impossible to contain. Two drivers carrying Ebola supplies for a company WHO uses were killed in an armed attack overnight, the Director-General [said](https://x.com/DrTedros/status/2129501070065828112).
 
-Transmission is high and sustained. WHO counted 937 new cases and 531 deaths in the twelve days to December 2. Nord-Kivu has reported more cases than Ituri over the past three weeks, though Ituri still holds about two thirds of the national total. Contact tracing reaches about 81 percent of listed contacts, short of the 95 percent target.
+Fighting has derailed the response in Ituri, Haut-Uele and Nord-Kivu, the provinces reporting more than 95 percent of new cases. Attacks last month killed 94 people in one North Kivu town and displaced 34,000, among them five confirmed Ebola patients, and [fresh clashes](https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola) have displaced 114,000 more. WHO moved 31 staff out of seven health zones in Ituri last week.
 
-Across the five countries that have reported cases, the total stands at **12,581 confirmed cases and 6,213 confirmed deaths**.
+Congo reported 67 new confirmed cases on December 3 and 51 on December 4. The five-country total stands at **12,699 confirmed cases and 6,293 confirmed deaths**.
