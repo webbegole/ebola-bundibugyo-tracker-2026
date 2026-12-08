@@ -12,8 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**December 6.** WHO says violence in eastern Congo is making the outbreak nearly impossible to contain. Two drivers carrying Ebola supplies for a company WHO uses were killed in an armed attack overnight, the Director-General [said](https://x.com/DrTedros/status/2129501070065828112).
+**December 8.** WHO published its first reconciled weekly report in three weeks, covering November 23 to 29. It counts [480 confirmed cases and 250 confirmed deaths](https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november) for that week, 5.7 percent more cases and 3.7 percent more deaths than the week before.
 
-Fighting has derailed the response in Ituri, Haut-Uele and Nord-Kivu, the provinces reporting more than 95 percent of new cases. Attacks last month killed 94 people in one North Kivu town and displaced 34,000, among them five confirmed Ebola patients, and [fresh clashes](https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola) have displaced 114,000 more. WHO moved 31 staff out of seven health zones in Ituri last week.
+Nord-Kivu reported more cases than Ituri for the second week running. About 63 percent of deaths happened outside treatment centres. WHO has verified at least 94 attacks on health care since the emergency was declared. Kenya can be declared Ebola-free on December 23 if no new case appears.
 
-Congo reported 67 new confirmed cases on December 3 and 51 on December 4. The five-country total stands at **12,699 confirmed cases and 6,293 confirmed deaths**.
+Congo reported 90 new confirmed cases on December 5. The five-country total stands at **12,789 confirmed cases and 6,336 confirmed deaths**.
