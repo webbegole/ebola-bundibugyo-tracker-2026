@@ -12,8 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**December 8.** Nigeria was [declared Ebola-free](https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission) on December 7, 42 days after its only patient left the country. Health Minister Muhammad Ali Pate announced it in Abuja. All 62 of that patient's contacts finished monitoring and none fell ill.
+**December 9.** WHO Director-General Tedros Adhanom Ghebreyesus asked the UN Security Council to press for [truces of at least six months](https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026) across Congo, so health teams can reach the places still driving the outbreak. He called insecurity the biggest barrier to ending it, ahead of money or vaccines.
 
-Africa CDC called the result proof that early detection can stop Ebola before it spreads. Nigeria is the third country to close out its chapter of this outbreak, after Uganda and France in August. Kenya can be declared free on December 23.
+WHO has verified 119 attacks on health care since May. Attacks in North Kivu last month killed almost 100 civilians and displaced more than 34,000 people, among them five Ebola patients and about 1,000 known contacts. New cases there have since doubled and deaths have tripled.
 
-Congo reported 82 new confirmed cases and 52 confirmed deaths on December 6. The five-country total stands at **12,871 confirmed cases and 6,388 confirmed deaths**.
+Transmission has stopped in the four affected provinces without fighting and continues in the four with it. The five-country total stands at **12,919 confirmed cases and 6,420 confirmed deaths**.
