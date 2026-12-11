@@ -12,8 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**December 9.** WHO Director-General Tedros Adhanom Ghebreyesus asked the UN Security Council to press for [truces of at least six months](https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026) across Congo, so health teams can reach the places still driving the outbreak. He called insecurity the biggest barrier to ending it, ahead of money or vaccines.
+**December 10.** Congo has passed 13,000 confirmed cases. The [latest government report](https://insp.cd/wp-content/uploads/2026/12/SitRep_N209_09-12-2026_VF-1.pdf) puts the national count at 13,037 confirmed cases and 6,495 confirmed deaths, after 81 new cases and 50 new deaths in a day. Thirty-five of those deaths happened in the community rather than in a treatment centre.
 
-WHO has verified 119 attacks on health care since May. Attacks in North Kivu last month killed almost 100 civilians and displaced more than 34,000 people, among them five Ebola patients and about 1,000 known contacts. New cases there have since doubled and deaths have tripled.
+Ituri and North Kivu took 80 of the 81 new cases. Tshopo reported one. Contact tracing reached 83.8 percent of listed contacts, up from 81.6 percent the day before.
 
-Transmission has stopped in the four affected provinces without fighting and continues in the four with it. The five-country total stands at **12,919 confirmed cases and 6,420 confirmed deaths**.
+Nineteen health zones have now gone at least 42 days without a confirmed case, and five more have gone between 22 and 42 days. The five-country total stands at **13,068 confirmed cases and 6,499 confirmed deaths**.
