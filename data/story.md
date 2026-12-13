@@ -12,8 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**December 10.** Congo has passed 13,000 confirmed cases. The [latest government report](https://insp.cd/wp-content/uploads/2026/12/SitRep_N209_09-12-2026_VF-1.pdf) puts the national count at 13,037 confirmed cases and 6,495 confirmed deaths, after 81 new cases and 50 new deaths in a day. Thirty-five of those deaths happened in the community rather than in a treatment centre.
+**December 12.** The death rate among Congo's confirmed Ebola cases has reached 50 percent. The [latest government report](https://insp.cd/wp-content/uploads/2026/12/SitRep_N211_11-12-2026_corrige_VF.pdf) records 6,575 confirmed deaths against 13,158 confirmed cases, the first time the national case fatality rate has reached that mark.
 
-Ituri and North Kivu took 80 of the 81 new cases. Tshopo reported one. Contact tracing reached 83.8 percent of listed contacts, up from 81.6 percent the day before.
+The day itself was quieter than most. Congo recorded 53 new cases, its lowest daily count since December 5, and 30 new deaths, down 40 percent. Thirty-two patients were discharged, almost three times the day before.
 
-Nineteen health zones have now gone at least 42 days without a confirmed case, and five more have gone between 22 and 42 days. The five-country total stands at **13,068 confirmed cases and 6,499 confirmed deaths**.
+Contact tracing reached 82.8 percent of listed contacts, short of the 95 percent target. The five-country total stands at **13,189 confirmed cases and 6,579 confirmed deaths**.
