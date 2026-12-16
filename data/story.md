@@ -12,8 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**December 12.** The death rate among Congo's confirmed Ebola cases has reached 50 percent. The [latest government report](https://insp.cd/wp-content/uploads/2026/12/SitRep_N211_11-12-2026_corrige_VF.pdf) records 6,575 confirmed deaths against 13,158 confirmed cases, the first time the national case fatality rate has reached that mark.
+**December 15.** WHO says insecurity is now one of the biggest obstacles to Congo's Ebola response. In an [account from Mabalako](https://www.afro.who.int/countries/democratic-republic-of-congo/news/insecurity-hampers-democratic-republic-congos-ebola-response) in North Kivu, armed attacks in November left health facilities looted and burned, about 100 people dead and some 34,000 displaced. Around 1,000 known Ebola contacts fled and have not been traced.
 
-The day itself was quieter than most. Congo recorded 53 new cases, its lowest daily count since December 5, and 30 new deaths, down 40 percent. Thirty-two patients were discharged, almost three times the day before.
+Cases in Mabalako have doubled since those attacks. More than 95 percent of new cases are now reported from North Kivu, Ituri and Haut-Uele.
 
-Contact tracing reached 82.8 percent of listed contacts, short of the 95 percent target. The five-country total stands at **13,189 confirmed cases and 6,579 confirmed deaths**.
+WHO's director general has asked the UN Security Council to call for a six month truce so health and aid workers can reach affected communities. A rapid response team is deploying to Mabalako. The five-country total stands at **13,425 confirmed cases and 6,639 confirmed deaths**.
