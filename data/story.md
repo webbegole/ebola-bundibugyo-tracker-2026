@@ -12,8 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**December 15.** WHO says insecurity is now one of the biggest obstacles to Congo's Ebola response. In an [account from Mabalako](https://www.afro.who.int/countries/democratic-republic-of-congo/news/insecurity-hampers-democratic-republic-congos-ebola-response) in North Kivu, armed attacks in November left health facilities looted and burned, about 100 people dead and some 34,000 displaced. Around 1,000 known Ebola contacts fled and have not been traced.
+**December 16.** Police fired warning shots to disperse protesters in Beni after civil society groups called a shutdown over the handling of the epidemic, [AFP reports](https://citizen.digital/article/police-fire-to-disperse-ebola-protest-in-east-dr-congo-n395742). Demonstrators barricaded roads and burned market stalls. They want schools, churches and bars closed while markets stay crowded.
 
-Cases in Mabalako have doubled since those attacks. More than 95 percent of new cases are now reported from North Kivu, Ituri and Haut-Uele.
+Beni is the outbreak's most active hotspot, with 1,392 cases and 907 deaths. Health workers there began a strike on Monday over unpaid bonuses. The health ministry's [daily report](https://insp.cd/wp-content/uploads/2026/12/SitRep_N214_14-12-2026_VF.pdf) records the same strike in Oicha and Mabalako, over arrears of more than three months, and puts contact tracing at 74 percent.
 
-WHO's director general has asked the UN Security Council to call for a six month truce so health and aid workers can reach affected communities. A rapid response team is deploying to Mabalako. The five-country total stands at **13,425 confirmed cases and 6,639 confirmed deaths**.
+The five-country total stands at **13,377 confirmed cases and 6,682 confirmed deaths**.
