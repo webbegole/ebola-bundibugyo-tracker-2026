@@ -12,8 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**December 16.** Police fired warning shots to disperse protesters in Beni after civil society groups called a shutdown over the handling of the epidemic, [AFP reports](https://citizen.digital/article/police-fire-to-disperse-ebola-protest-in-east-dr-congo-n395742). Demonstrators barricaded roads and burned market stalls. They want schools, churches and bars closed while markets stay crowded.
+**December 17.** The WHO Director-General arrived in Congo for his third visit since the outbreak was declared, and [said he had asked the UN Security Council](https://www.who.int/philippines/news/detail-global/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola) for truces of at least six months in every province.
 
-Beni is the outbreak's most active hotspot, with 1,392 cases and 907 deaths. Health workers there began a strike on Monday over unpaid bonuses. The health ministry's [daily report](https://insp.cd/wp-content/uploads/2026/12/SitRep_N214_14-12-2026_VF.pdf) records the same strike in Oicha and Mabalako, over arrears of more than three months, and puts contact tracing at 74 percent.
+WHO reports 138 attacks on health care since May, about one every other day, with seven deaths and 42 injuries. Tedros Adhanom Ghebreyesus told [a briefing on December 16](https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-acanu-media-briefing---16-december-2026) that transmission has been interrupted in the four affected provinces without violence and continues in the four where fighting goes on. He called insecurity the biggest barrier to control.
 
-The five-country total stands at **13,377 confirmed cases and 6,682 confirmed deaths**.
+The five-country total stands at **13,423 confirmed cases and 6,714 confirmed deaths**.
