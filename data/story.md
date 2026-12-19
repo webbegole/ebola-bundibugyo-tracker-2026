@@ -12,8 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**December 17.** The WHO Director-General arrived in Congo for his third visit since the outbreak was declared, and [said he had asked the UN Security Council](https://www.who.int/philippines/news/detail-global/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola) for truces of at least six months in every province.
+**December 18.** The International Monetary Fund has unlocked about $755 million for Congo after completing two lending programme reviews, and raised the country's access by 399.75 million Special Drawing Rights to fund the Ebola response and build readiness for future health emergencies, [Reuters reports](https://kfgo.com/2026/12/18/imf-unlocks-755-million-for-congo-as-ebola-outbreak-spreads/).
 
-WHO reports 138 attacks on health care since May, about one every other day, with seven deaths and 42 injuries. Tedros Adhanom Ghebreyesus told [a briefing on December 16](https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-acanu-media-briefing---16-december-2026) that transmission has been interrupted in the four affected provinces without violence and continues in the four where fighting goes on. He called insecurity the biggest barrier to control.
+The Fund said the outbreak is weighing on Congo alongside the fighting in the east, with a high human toll and disrupted economic activity, and urged the government to curb spending and lift domestic revenue. It rates the country at moderate risk of debt distress.
 
-The five-country total stands at **13,423 confirmed cases and 6,714 confirmed deaths**.
+The money arrives with the response strained. Government figures for [December 17](https://insp.cd/wp-content/uploads/2026/12/SitRep_N217_17-12-2026.pdf) show contact tracing reaching 73.5 percent of listed contacts, the lowest this month, and 32 percent in Beni. The total stands at **13,524 confirmed cases and 6,771 confirmed deaths**.
