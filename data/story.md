@@ -12,8 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**December 19.** Doctors Without Borders says two petrol bombs hit its Ebola treatment centre in Beni on December 16, and a health centre it supports was attacked the same day. The treatment centre was caring for 36 patients. No one was hurt and the work continued. [MSF calls it](https://www.msf.org/drc-attacks-healthcare-jeopardise-patient-and-staff-safety-north-kivu-province) the third attack on that centre in 40 days.
+**December 20.** WHO Director-General Tedros Adhanom Ghebreyesus closed his third visit to Congo in Beni with an [appeal for peace](https://who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola). He asked the UN Security Council again for humanitarian truces of at least six months in North Kivu, Ituri and Haut-Uele, and for safe corridors for medical staff. The visit covered Kinshasa, Bunia, Rwampara, Beni and Mabalako.
 
-WHO Director-General Tedros Adhanom Ghebreyesus reached Bunia on December 19 to press for a truce, his third visit to Congo since May. He calls insecurity the biggest obstacle to containing the outbreak and asked the UN Security Council last week for truces of at least six months, the [Associated Press reports](https://www.itv.com/news/2026-12-19/who-chief-arrives-in-eastern-congo-to-push-for-truce).
+At Rwampara he opened a fifth Ituri site for the Tumaini vaccine trial. WHO counts 138 attacks on health care since May. Seven people were killed and 42 injured.
 
-Congo logged 73 new confirmed cases on [December 18](https://insp.cd/wp-content/uploads/2026/12/SitRep_N218_18-12-2026_VF.pdf), up from 48 the day before and the most in nine days. The total stands at **13,597 confirmed cases and 6,804 confirmed deaths**.
+The outbreak total stands at **13,597 confirmed cases and 6,804 confirmed deaths**, reported as of [December 18](https://insp.cd/wp-content/uploads/2026/12/SitRep_N218_18-12-2026_VF.pdf).
