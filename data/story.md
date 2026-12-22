@@ -12,8 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**December 20.** WHO Director-General Tedros Adhanom Ghebreyesus closed his third visit to Congo in Beni with an [appeal for peace](https://who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola). He asked the UN Security Council again for humanitarian truces of at least six months in North Kivu, Ituri and Haut-Uele, and for safe corridors for medical staff. The visit covered Kinshasa, Bunia, Rwampara, Beni and Mabalako.
+**December 21.** WHO Director-General Tedros Adhanom Ghebreyesus told the Associated Press the outbreak [may not end until vaccines and treatments are ready](https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says). He said he still believes it can end in 2027. Preliminary results on vaccine efficacy are expected early next year.
 
-At Rwampara he opened a fifth Ituri site for the Tumaini vaccine trial. WHO counts 138 attacks on health care since May. Seven people were killed and 42 injured.
+He named security as the most pressing problem. Transmission has stopped in the four affected provinces without armed conflict and continues in the four with it. More than 90 percent of new infections are in Ituri and North Kivu. Fighting in North Kivu displaced nearly 34,000 people in November, among them five confirmed patients and more than 1,000 contacts who could no longer be traced.
 
-The outbreak total stands at **13,597 confirmed cases and 6,804 confirmed deaths**, reported as of [December 18](https://insp.cd/wp-content/uploads/2026/12/SitRep_N218_18-12-2026_VF.pdf).
+The outbreak total stands at **13,668 confirmed cases and 6,847 confirmed deaths**, reported as of [December 19](https://insp.cd/wp-content/uploads/2026/12/SitRep_N219_19-12-2026_VF.pdf).
