@@ -8,12 +8,10 @@ The response has scaled fast. By [day 100](https://www.afro.who.int/countries/de
 
 Conflict, population movement and hostility to the response make containment harder. Treatment centres have been attacked and burned. In September a local official was [beaten to death](https://www.africanews.com/2026/09/29/congolese-politician-beaten-to-death-after-promoting-ebola-awareness/) in Butembo after saying on the radio that Ebola is real.
 
-The virus has reached eight DRC provinces and four other countries. Uganda's outbreak was declared over on August 27. France's single imported case recovered in July. Kenya discharged its last patient on November 11, and Nigeria was declared Ebola-free on December 7. Congo is now the only country with active transmission.
+The virus has reached eight DRC provinces and four other countries. Uganda's outbreak was declared over on August 27. France's single imported case recovered in July. Nigeria was declared Ebola-free on December 7 and Kenya on December 23. Congo is now the only country with active transmission.
 
 ## Latest update
 
-**December 21.** WHO Director-General Tedros Adhanom Ghebreyesus told the Associated Press the outbreak [may not end until vaccines and treatments are ready](https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says). He said he still believes it can end in 2027. Preliminary results on vaccine efficacy are expected early next year.
+**December 23.** Kenya declared its Ebola outbreak over, after [42 days with no new infection](https://afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases). The country reported nine cases and two deaths since its first case was confirmed on October 6. Seven patients recovered. Health workers traced and monitored 135 contacts.
 
-He named security as the most pressing problem. Transmission has stopped in the four affected provinces without armed conflict and continues in the four with it. More than 90 percent of new infections are in Ituri and North Kivu. Fighting in North Kivu displaced nearly 34,000 people in November, among them five confirmed patients and more than 1,000 contacts who could no longer be traced.
-
-The outbreak total stands at **13,668 confirmed cases and 6,847 confirmed deaths**, reported as of [December 19](https://insp.cd/wp-content/uploads/2026/12/SitRep_N219_19-12-2026_VF.pdf).
+Congo is now the only country still reporting cases. The outbreak total stands at **13,790 confirmed cases and 6,921 confirmed deaths**, reported as of [December 21](https://insp.cd/wp-content/uploads/2026/12/SitRep_N221_21-12-2026_VF.pdf).
