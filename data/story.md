@@ -12,6 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**December 23.** Kenya declared its Ebola outbreak over, after [42 days with no new infection](https://afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases). The country reported nine cases and two deaths since its first case was confirmed on October 6. Seven patients recovered. Health workers traced and monitored 135 contacts.
+**December 24.** Health authorities in rebel-held parts of eastern Congo recorded four times as many Ebola cases as the national government published, [Reuters reported](https://cyprus-mail.com/2026/12/24/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show), citing documents it reviewed. Local teams logged 44 cases and 24 deaths. National figures for the same areas show 11 cases and 7 deaths.
 
-Congo is now the only country still reporting cases. The outbreak total stands at **13,790 confirmed cases and 6,921 confirmed deaths**, reported as of [December 21](https://insp.cd/wp-content/uploads/2026/12/SitRep_N221_21-12-2026_VF.pdf).
+Most of those cases were documented in late November. The higher figures reached aid agencies in early December and were still outside the national statistics three weeks later. WHO says it is aware of the gap and is working with the government to reconcile the data.
+
+This tracker follows the official national series. The outbreak total stands at **13,859 confirmed cases and 6,959 confirmed deaths**, reported as of [December 22](https://insp.cd/wp-content/uploads/2026/12/SitRep_N222_22-12-2026_VF.pdf).
