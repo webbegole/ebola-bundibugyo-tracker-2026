@@ -4,7 +4,7 @@ The outbreak began in the Democratic Republic of the Congo's Ituri Province. The
 
 WHO declared a [Public Health Emergency of International Concern](https://www.who.int/news/item/17-05-2026-epidemic-of-ebola-disease-in-the-democratic-republic-of-the-congo-and-uganda-determined-a-public-health-emergency-of-international-concern) on May 17, and Africa CDC declared a continental emergency a day later. WHO now says transmission probably began in February. Early cases were logged as malaria and typhoid, and the first lab tests looked for a different Ebola species.
 
-The response has scaled fast. By [day 100](https://www.afro.who.int/countries/democratic-republic-of-congo/news/over-5200-cases-recorded-democratic-republic-congocrosses100-days-ebola-outbreak-declaration), testing had grown from one lab to 19 and treatment beds from under 10 to more than 1,300. The curve has not bent. About 60 percent of deaths happen outside treatment centres, among people the system never reached. CDC calls it the [second-largest Ebola outbreak on record](https://www.cdc.gov/ebola/situation-summary/).
+The response has scaled fast. By [day 100](https://www.afro.who.int/countries/democratic-republic-of-congo/news/over-5200-cases-recorded-democratic-republic-congocrosses100-days-ebola-outbreak-declaration), testing had grown from one lab to 19 and treatment beds from under 10 to more than 1,300. The curve has not bent. Nord-Kivu has reported more new cases than Ituri for four straight weeks, moving the outbreak's centre of gravity south. About 60 percent of deaths happen outside treatment centres, among people the system never reached. CDC calls it the [second-largest Ebola outbreak on record](https://www.cdc.gov/ebola/situation-summary/).
 
 Conflict, population movement and hostility to the response make containment harder. Treatment centres have been attacked and burned. In September a local official was [beaten to death](https://www.africanews.com/2026/09/29/congolese-politician-beaten-to-death-after-promoting-ebola-awareness/) in Butembo after saying on the radio that Ebola is real.
 
@@ -12,8 +12,8 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 ## Latest update
 
-**December 24.** Health authorities in rebel-held parts of eastern Congo recorded four times as many Ebola cases as the national government published, [Reuters reported](https://cyprus-mail.com/2026/12/24/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show), citing documents it reviewed. Local teams logged 44 cases and 24 deaths. National figures for the same areas show 11 cases and 7 deaths.
+**December 26.** Confirmed deaths in Congo's Ebola outbreak passed 7,000. The health ministry put the toll at 7,021 on December 26, and news agencies [reported it](https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo) the same day. About 870 people were in treatment or isolation.
 
-Most of those cases were documented in late November. The higher figures reached aid agencies in early December and were still outside the national statistics three weeks later. WHO says it is aware of the gap and is working with the government to reconcile the data.
+The case fatality ratio crossed 50 percent this month. In parts of Nord-Kivu, including Beni, it is above 60 percent. More than 60 percent of deaths still happen outside treatment centres.
 
-This tracker follows the official national series. The outbreak total stands at **13,859 confirmed cases and 6,959 confirmed deaths**, reported as of [December 22](https://insp.cd/wp-content/uploads/2026/12/SitRep_N222_22-12-2026_VF.pdf).
+Fighting in the east keeps disrupting containment. WHO Director-General Tedros visited Bunia and other hotspots last weekend and called for a ceasefire so health teams can work safely. The outbreak total stands at **13,977 confirmed cases and 7,025 confirmed deaths**.
