@@ -14,6 +14,6 @@ The virus has reached eight DRC provinces and four other countries. Uganda's out
 
 **December 26.** Confirmed deaths in Congo's Ebola outbreak passed 7,000. The health ministry put the toll at 7,021 on December 26, and news agencies [reported it](https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo) the same day. About 870 people were in treatment or isolation.
 
-The case fatality ratio crossed 50 percent this month. In parts of Nord-Kivu, including Beni, it is above 60 percent. More than 60 percent of deaths still happen outside treatment centres.
+The case fatality ratio crossed 50 percent this month. In parts of Nord-Kivu, including Beni, it is above 60 percent. More than 60 percent of deaths still happen outside treatment centres. Officials in Tshopo also [confirmed Ebola on Kisanga island](https://actualite.cd/2026/12/26/kisangani-les-autorites-confirment-des-cas-debola-sur-lile-kisanga-apres-plus-de-30) near Kisangani, where more than 30 people have died since late November.
 
 Fighting in the east keeps disrupting containment. WHO Director-General Tedros visited Bunia and other hotspots last weekend and called for a ceasefire so health teams can work safely. The outbreak total stands at **13,977 confirmed cases and 7,025 confirmed deaths**.
