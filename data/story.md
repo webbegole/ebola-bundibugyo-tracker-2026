@@ -10,10 +10,12 @@ Conflict, population movement and hostility to the response make containment har
 
 The virus has reached eight DRC provinces and four other countries. Uganda's outbreak was declared over on August 27. France's single imported case recovered in July. Nigeria was declared Ebola-free on December 7 and Kenya on December 23. Congo is now the only country with active transmission.
 
+Confirmed deaths passed 7,000 in late December and the case fatality ratio crossed 50 percent, the highest of any large Ebola outbreak on record. More than 60 percent of deaths still happen outside treatment centres. Officials in Tshopo [confirmed Ebola on Kisanga island](https://actualite.cd/2026/12/26/kisangani-les-autorites-confirment-des-cas-debola-sur-lile-kisanga-apres-plus-de-30) near Kisangani on December 26, after more than 30 people had died there since late November.
+
 ## Latest update
 
-**December 26.** Confirmed deaths in Congo's Ebola outbreak passed 7,000. The health ministry put the toll at 7,021 on December 26, and news agencies [reported it](https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo) the same day. About 870 people were in treatment or isolation.
+**December 28.** Congo's Ebola outbreak passed 14,000 confirmed cases. The health ministry put the national count at 14,001 on December 27, and the Associated Press [reported it](https://www.ctvnews.ca/health/article/ebola-in-congo-tops-14000-confirmed-cases/) the same day. [Africa CDC](https://x.com/AfricaCDC) puts the outbreak total across five countries at **14,032 confirmed cases and 7,070 confirmed deaths**.
 
-The case fatality ratio crossed 50 percent this month. In parts of Nord-Kivu, including Beni, it is above 60 percent. More than 60 percent of deaths still happen outside treatment centres. Officials in Tshopo also [confirmed Ebola on Kisanga island](https://actualite.cd/2026/12/26/kisangani-les-autorites-confirment-des-cas-debola-sur-lile-kisanga-apres-plus-de-30) near Kisangani, where more than 30 people have died since late November.
+Congo confirmed 55 new cases on December 25, down from 71 the day before. Ituri and Nord-Kivu accounted for all of them, and six of the eight affected provinces reported none. Forty-five deaths were confirmed in a day, 25 of them in the community rather than in a treatment centre.
 
-Fighting in the east keeps disrupting containment. WHO Director-General Tedros visited Bunia and other hotspots last weekend and called for a ceasefire so health teams can work safely. The outbreak total stands at **13,977 confirmed cases and 7,025 confirmed deaths**.
+The case fatality ratio stands at 50.5 percent, and Nord-Kivu is higher at 57.4 percent. About 850 people are in treatment or isolation.
