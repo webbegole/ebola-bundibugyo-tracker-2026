@@ -14,8 +14,8 @@ Confirmed deaths passed 7,000 in late December and the case fatality ratio cross
 
 ## Latest update
 
-**December 28.** Congo's Ebola outbreak passed 14,000 confirmed cases. The health ministry put the national count at 14,001 on December 27, and the Associated Press [reported it](https://www.ctvnews.ca/health/article/ebola-in-congo-tops-14000-confirmed-cases/) the same day. [Africa CDC](https://x.com/AfricaCDC) puts the outbreak total across five countries at **14,032 confirmed cases and 7,070 confirmed deaths**.
+**December 28.** Congo reported 59 new confirmed cases on December 27, up a quarter from the day before. Nord-Kivu accounted for 46 of them and now drives nearly four in five new infections. The health ministry's [situation report](https://insp.cd/wp-content/uploads/2026/12/SitRep_N227_27-12-2026_VF.pdf) puts the national count at 14,141 confirmed cases and 7,139 deaths. Across five countries the outbreak stands at **14,172 confirmed cases and 7,143 deaths**.
 
-Congo confirmed 55 new cases on December 25, down from 71 the day before. Ituri and Nord-Kivu accounted for all of them, and six of the eight affected provinces reported none. Forty-five deaths were confirmed in a day, 25 of them in the community rather than in a treatment centre.
+Twenty-six deaths were confirmed in a day, 17 of them in the community rather than in a treatment centre. About 900 people are in treatment or isolation. Nord-Kivu's case fatality ratio is 57.3 percent against a national 50.5 percent.
 
-The case fatality ratio stands at 50.5 percent, and Nord-Kivu is higher at 57.4 percent. About 850 people are in treatment or isolation.
+The United States has [withdrawn its travel notice](https://wwwnc.cdc.gov/travel/notices) for Kenya, five days after Kenya declared its outbreak over. Notices remain in force for Congo and Uganda.
