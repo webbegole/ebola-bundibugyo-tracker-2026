@@ -14,8 +14,8 @@ Confirmed deaths passed 7,000 in late December and the case fatality ratio cross
 
 ## Latest update
 
-**December 28.** Congo reported 59 new confirmed cases on December 27, up a quarter from the day before. Nord-Kivu accounted for 46 of them and now drives nearly four in five new infections. The health ministry's [situation report](https://insp.cd/wp-content/uploads/2026/12/SitRep_N227_27-12-2026_VF.pdf) puts the national count at 14,141 confirmed cases and 7,139 deaths. Across five countries the outbreak stands at **14,172 confirmed cases and 7,143 deaths**.
+**December 29.** WHO's expert immunization group reviewed new evidence and reaffirmed that the licensed Ebola vaccine Ervebo should not be used programmatically against Bundibugyo virus. Its [interim guidance](https://iris.who.int/items/95d284eb-dca8-4922-a781-d640921d80ea) keeps the vaccine inside research protocols and urges a faster, larger trial.
 
-Twenty-six deaths were confirmed in a day, 17 of them in the community rather than in a treatment centre. About 900 people are in treatment or isolation. Nord-Kivu's case fatality ratio is 57.3 percent against a national 50.5 percent.
+Congo reported 55 new confirmed cases on December 28 and 43 confirmed deaths, nearly two thirds more deaths than the day before. Ituri and Nord-Kivu accounted for every new case. The health ministry's [situation report](https://insp.cd/wp-content/uploads/2026/12/SitRep_N228_28-12-2026_VF.pdf) puts the national count at 14,195 confirmed cases and 7,184 deaths. Across five countries the outbreak stands at **14,226 confirmed cases and 7,188 deaths**.
 
-The United States has [withdrawn its travel notice](https://wwwnc.cdc.gov/travel/notices) for Kenya, five days after Kenya declared its outbreak over. Notices remain in force for Congo and Uganda.
+Kamango in Nord-Kivu became the 70th health zone to report a case. Nearly 960 people are in treatment or isolation.
