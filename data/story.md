@@ -14,8 +14,8 @@ Confirmed deaths passed 7,000 in late December and the case fatality ratio cross
 
 ## Latest update
 
-**December 29.** WHO's expert immunization group reviewed new evidence and reaffirmed that the licensed Ebola vaccine Ervebo should not be used programmatically against Bundibugyo virus. Its [interim guidance](https://iris.who.int/items/95d284eb-dca8-4922-a781-d640921d80ea) keeps the vaccine inside research protocols and urges a faster, larger trial.
+**December 31.** Congo's government and the rebel Front for the Refoundation of the Nation agreed to a [one-month humanitarian pause](https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting) in the east. It names North Kivu and South Kivu, where fighting has held up medical supplies and kept patients from care. It does not cover Ituri, the province with the most cases and deaths.
 
-Congo reported 55 new confirmed cases on December 28 and 43 confirmed deaths, nearly two thirds more deaths than the day before. Ituri and Nord-Kivu accounted for every new case. The health ministry's [situation report](https://insp.cd/wp-content/uploads/2026/12/SitRep_N228_28-12-2026_VF.pdf) puts the national count at 14,195 confirmed cases and 7,184 deaths. Across five countries the outbreak stands at **14,226 confirmed cases and 7,188 deaths**.
+Congo reported 65 new confirmed cases on December 30 and 31 confirmed deaths. Nord-Kivu accounted for 48 of the new cases and Ituri for 17. The health ministry's [situation report](https://insp.cd/wp-content/uploads/2026/12/SitRep_N230_30-12-2026_VF.pdf) puts the national count at 14,324 confirmed cases and 7,270 deaths. Across five countries the outbreak stands at **14,355 confirmed cases and 7,274 deaths**.
 
-Kamango in Nord-Kivu became the 70th health zone to report a case. Nearly 960 people are in treatment or isolation.
+More than 1,000 people are now in treatment or isolation.
